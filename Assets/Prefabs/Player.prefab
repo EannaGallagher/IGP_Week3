@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: -6335993898797233321}
   - component: {fileID: 8668637958175215785}
   - component: {fileID: -3190856260767304945}
+  - component: {fileID: 5647235822964947116}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -229,3 +230,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1de4a4769fcd228428ed8d6c975e3695, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerRespawn
+--- !u!114 &5647235822964947116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9143610343719954566}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64f0833ca55a8074d9da0868ba9b5c86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectHealth
+  MaxHealth: 100
